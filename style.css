@@ -1,0 +1,30 @@
+form {
+    margin-left: 200px;
+  max-width: 350px;
+
+}
+
+#fieldsetCliente{
+    margin-top: 100px;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 30px;
+
+}
+
+#fieldsetEndereco{
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 30px;
+
+}
+
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  display: contents;
+  justify-content: center;
+}
