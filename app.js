@@ -13,16 +13,32 @@ const InputEndereco = {
     uf: document.querySelector("#uf"),
 }
 
-const element = {
-  form: document.querySelector("#dadosCliente"),
+const InputProduto = {
+    nomeProduto: document.querySelector("#produto"),
+    quantidade: document.querySelector("#quantidade"),
+    valor: document.querySelector("#valor"),
+    lista: [],
+    somaFinal: 0
 }
 
-element.form.addEventListener('submit', (event)=>{
+const element = {
+  formEndereco: document.querySelector("#formCliente"),
+  formProduto: document.querySelector("#formLista")
+}
+
+element.formEndereco.addEventListener('submit', (event)=>{
     event.preventDefault();
-    console.log(inputCliente.nome.value)
-    console.log(inputCliente.cpf.value)
-    console.log(InputEndereco.cep.value)
     consultaCEP(InputEndereco.cep.value)
+})
+
+element.formProduto.addEventListener('submit', (event)=>{
+    event.preventDefault();
+    let produto = {
+        nomeProduto: InputProduto.nomeProduto.value,
+        quantidade: InputProduto.quantidade.value,
+        valor: InputProduto.valor.value,
+    }
+    listaProdutos(produto)
 })
 
 async function consultaCEP(cep) {
@@ -37,6 +53,25 @@ async function consultaCEP(cep) {
         uf: resposta.uf,
     }
     console.log(dadosDoCep)
-    return dadosDoCep
+    // return dadosDoCep
+    inserirEndereco(dadosDoCep)
 }
 
+function inserirEndereco(dadosDoCep){
+    InputEndereco.endereco.value = dadosDoCep.endereco
+    InputEndereco.bairro.value = dadosDoCep.bairro
+    InputEndereco.complemento.value = dadosDoCep.complemento
+    InputEndereco.cidade.value = dadosDoCep.cidade
+    InputEndereco.uf.value = dadosDoCep.uf
+}
+
+function listaProdutos(item){
+InputProduto.lista.push(item)
+console.log(InputProduto.lista)
+somaLista(InputProduto)
+}
+
+function somaLista(itensTotais){
+        itensTotais.somaFinal +=  InputProduto.quantidade.value * InputProduto.valor.value
+        console.log(itensTotais.somaFinal)
+}

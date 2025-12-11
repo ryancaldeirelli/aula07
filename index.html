@@ -1,60 +1,74 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script src="app.js" defer></script>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css" />
     <title>Document</title>
-</head>
-<body>
+  </head>
+  <body>
     <div>
-        <form id="dadosCliente" action="" >
+      <form id="formCliente" action="">
+        <fieldset id="fieldsetCliente">
+          <legend>Cliente</legend>
+          <label for="nome">Nome:</label>
+          <input type="text" name="nome" id="nome" />
 
-            <fieldset id="fieldsetCliente">
-                <legend>Cliente</legend>
-        <label for="nome">Nome:</label>
-        <input type="text" name="nome" id="nome">
-        
-        <label for="cpf">CPF:</label>
-        <input type="number" name="cpf" id="cpf">
-                </fieldset>
-        
-            <fieldset id="fieldsetEndereco">
-                <legend>Endereço</legend>
-
-        <label for="cep">CEP:</label>
-        <input type="number" name="cep" id="cep">
-        
-        <label for="endereco">Endereço:</label>
-        <input type="text" name="endereco" id="endereco">
-
-        <label for="numero">N°:</label>
-        <input type="text" name="numero" id="numero">
-
-        <label for="bairro">Bairro:</label>
-        <input type="text" name="Bairro" id="Bairro">
-        
-        <label for="complemento">Complemento:</label>
-        <input type="text" name="complemento" id="complemento">
-
-        <label for="cidade">Cidade:</label>
-        <input type="text" name="cidade" id="cidade">
-
-        <label for="uf">UF:</label>
-        <input type="text" name="uf" id="uf">
-
-        <label for="item">Digite o item:</label>
-        <input type="text" name="item" id="item">
-
-        <label for="valor">Valor:</label>
-        <input type="number" name="valor" id="valor">
-
-        <button>Adicionar</button>
-        
+          <label for="cpf">CPF:</label>
+          <input type="number" name="cpf" id="cpf" />
         </fieldset>
 
-        </form> 
+        <fieldset id="fieldsetEndereco">
+          <legend>Endereço</legend>
+
+          <label for="cep">CEP:</label>
+          <input type="number" name="cep" id="cep" required />
+
+          <label for="endereco">Endereço:</label>
+          <input type="text" name="endereco" id="endereco" />
+
+          <label for="numero">N°:</label>
+          <input type="text" name="numero" id="numero" />
+
+          <label for="bairro">Bairro:</label>
+          <input type="text" name="Bairro" id="bairro" />
+
+          <label for="complemento">Complemento:</label>
+          <input type="text" name="complemento" id="complemento" />
+
+          <label for="cidade">Cidade:</label>
+          <input type="text" name="cidade" id="cidade" />
+
+          <label for="uf">UF:</label>
+          <input type="text" name="uf" id="uf" />
+          <button>Adicionar</button>
+        </fieldset>
+      </form>
     </div>
-</body>
+
+    <div>
+      <form action="" id="formLista">
+        <fieldset id="fieldsetLista">
+            <legend>Digite o Produto</legend>
+
+            <div id="produtoContainer">
+                <label for="produto">Produto:</label>
+          <input type="text" name="produto" id="produto" />
+            </div>
+<div id="quantidadeContainer">
+    <label for="quantidade">Quantidade:</label>
+          <input type="number" name="quantidade" id="quantidade" />
+</div>
+          
+          <div id="valorContainer">
+            <label for="valor">Valor:</label>
+          <input type="number" name="valor" id="valor" step="0.01"/>
+
+          </div>
+          <button id="buttonProduto">Adicionar</button>
+        </fieldset>
+      </form>
+    </div>
+  </body>
 </html>

@@ -1,7 +1,12 @@
-form {
-    margin-left: 200px;
-  max-width: 350px;
 
+#fieldsetLista {
+margin-top: 100px;
+  display: flex;
+  flex-direction: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 30px;
+  
 }
 
 #fieldsetCliente{
@@ -14,6 +19,8 @@ form {
 
 }
 
+
+
 #fieldsetEndereco{
   display: flex;
   flex-direction: column;
@@ -25,6 +32,24 @@ form {
 
 body {
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-  display: contents;
+  display: flex;
   justify-content: center;
 }
+
+#quantidade, #valor{
+  max-width: 40%;
+}
+
+#valor{
+  max-width: 40%;
+}
+
+#produto{
+  max-width: 100%;
+}
+
+#produtoContainer, #quantidadeContainer, #valorContainer{
+  display: flex;
+  flex-direction: column  ;
+}
+
